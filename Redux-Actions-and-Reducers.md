@@ -1,4 +1,4 @@
-### `Waiting` reducer
+## `Waiting` reducer
 
 `REQUEST_FRUITS`
 Changes waiting to true
@@ -37,22 +37,22 @@ Changes waiting to true
 Changes waiting to false
 
 
-### `FoodsList` reducer
+## `FoodsList` reducer
 
-`RECEIVE_FRUITS`
+`RECEIVE_FRUITS` 
 Changes state to have response from api call
 
-`RECEIVE_VEGES`
+`RECEIVE_VEGES`  
 Changes state to have response from api call
 
-`RECEIVE_GRAINS`
+`RECEIVE_GRAINS`  
 Changes state to have response from api call
 
-`RECEIVE_FISH`
+`RECEIVE_FISH` 
 Changes state to have response from api call
 
-`RECEIVE_MEAT`
+`RECEIVE_MEAT`  
 Changes state to have response from api call
 
-`RECEIVE_ANIMAL_BYPRODUCTS`
+`RECEIVE_ANIMAL_BYPRODUCTS`  
 Changes state to have response from api call
