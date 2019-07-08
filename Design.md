@@ -5,4 +5,4 @@ Home
 
 ![](https://i.imgur.com/Tv5G00O.jpg)
 
-you can find the semantic UI list element [here](https://react.semantic-ui.com/elements/list/#types-divided)
+you can find the semantic UI list element [here](https://react.semantic-ui.com/elements/list/#types-divided) and the nav/search bar [here ](https://semantic-ui.com/collections/menu.html)
