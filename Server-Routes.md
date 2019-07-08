@@ -1,6 +1,7 @@
-All routes prefixed with `/api/v1/`.
+## foods routes 
+All routes prefixed with `/api/v1/foods`.
 
-### GET /foods
+### GET /
 Returns the list of foods for populating the main page, e.g:
 ```js
 [
@@ -18,7 +19,7 @@ Returns the list of foods for populating the main page, e.g:
 ]
 ```
 
-### GET /foods/:id
+### GET /:id
 Returns a detailed object for the given `id`, e.g:
 ```js
 {
@@ -30,13 +31,18 @@ Returns a detailed object for the given `id`, e.g:
 }
 ```
 
-### PUT /foods/edit/:id
+### PUT /edit/:id
 Edits a detailed object for the given `id`.
 
-### PUT /food/new
+### PUT /new
 Creates a detailed object.
 
-### GET /category/meat
+
+## categories routes 
+All routes prefixed with `/api/v1/categories`.
+
+
+### GET /meat
 Returns the list of foods by category for populating the category page, e.g:
 ```js
 [
@@ -54,7 +60,7 @@ Returns the list of foods by category for populating the category page, e.g:
 ]
 ```
 
-### GET /category/fruit
+### GET /fruit
 Returns the list of foods by category for populating the category page, e.g:
 ```js
 [
@@ -72,7 +78,7 @@ Returns the list of foods by category for populating the category page, e.g:
 ]
 ```
 
-### GET /category/grains
+### GET /grains
 Returns the list of foods by category for populating the category page, e.g:
 ```js
 [
@@ -90,7 +96,7 @@ Returns the list of foods by category for populating the category page, e.g:
 ]
 ```
 
-### GET /category/vege
+### GET /vege
 Returns the list of foods by category for populating the category page, e.g:
 ```js
 [
