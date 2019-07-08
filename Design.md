@@ -7,7 +7,8 @@ For further questions or confirmations please talk to any of the product owners.
 
 ![](https://i.imgur.com/Tv5G00O.jpg)
 
-you can find the semantic UI list element [here](https://react.semantic-ui.com/elements/list/#types-divided) and the nav/search bar [here ](https://semantic-ui.com/collections/menu.html)
+you can find the semantic UI list element [here](https://react.semantic-ui.com/elements/list/#types-divided) and the nav/search bar [here ](https://semantic-ui.com/collections/menu.html).
+<br/>
 Each list item will link to its own information page
 
 ***
