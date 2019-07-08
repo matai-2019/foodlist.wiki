@@ -3,4 +3,4 @@ For further questions or confirmations please talk to any of the product owners.
 
 Home
 
-![](https://imgur.com/a/oV4iUSE)
+![](https://i.imgur.com/Tv5G00O.jpg)
