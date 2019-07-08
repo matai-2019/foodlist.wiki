@@ -37,4 +37,6 @@ You can decide how you would like the foods information to be displayed on this 
 
 ![](https://i.imgur.com/Pojvr3I.jpg)
 
-You can use the same semantic UI form element for the edit listing page- just make sure to populate the input fields with the listings information already in the database
+You can find the semantic UI form element [here](https://react.semantic-ui.com/collections/form/#types-form)
+<br/>
+You can use the same form element for the edit listing page- just make sure to populate the input fields with the listings information already in the database
