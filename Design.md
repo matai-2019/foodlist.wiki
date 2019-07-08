@@ -33,6 +33,8 @@ You can decide how you would like to indicate the C02 outputs of each food liste
 
 You can decide how you would like the foods information to be displayed on this page
 
+***
+
 **Add a new listing**
 
 ![](https://i.imgur.com/Pojvr3I.jpg)
