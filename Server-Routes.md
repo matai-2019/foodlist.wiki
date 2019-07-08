@@ -1,10 +1,31 @@
 All routes prefixed with `/api/v1/`.
 
-### GET /
-Gets the bundle. All other non-api routes also return the bundle.
-
 ### GET /foods
-Returns the list of food for populating the main page.
+Returns the list of foods for populating the main page, e.g:
+```js
+[
+  {
+    "id": 1,
+    "name": "Lamb",
+    "food_group_id": 5
+  },
+  {
+    "id": 2,
+    "name": "Beef",
+    "food_group_id": 5
+  },
+  ...
+]
+```
 
 ### GET /foods/:id
-Returns the list of food detail for any given fooID for food details page.
+Returns a detailed object for the given `id`, e.g:
+```js
+{
+  "id": 3,
+  "name": "Turkey",
+  "food_group": "meat",
+  "carbon_output": 403,
+  "water_usage": 52
+}
+```
