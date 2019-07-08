@@ -1,6 +1,9 @@
-```
-store = {
-foods: [{}, {}, ...]
-info: { pending: boolean, error: null || 'string'}
+```js
+{
+  foods: [ { }, { }, ... ],
+  info: {
+    pending: true,  // boolean
+    error: null || 'error message'  // null or string if error
+  }
 }
 ```
