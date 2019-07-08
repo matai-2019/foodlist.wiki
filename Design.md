@@ -11,7 +11,7 @@ you can find the semantic UI list element [here](https://react.semantic-ui.com/e
 
 ***
 
-**alphabetised listings**
+**Alphabetised listings**
 
 ![](https://i.imgur.com/89WtzLV.jpg)
 
