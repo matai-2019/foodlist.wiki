@@ -50,7 +50,12 @@ Response:
 Creates a new food.  
 `req.body`:
 ```js
-// TODO
+{
+  "name": "Dragonfruit",
+  "food_group": "fruit",
+  "carbon_output": 101,
+  "water_usage": 88
+}
 ```
 
 Response:
@@ -92,7 +97,7 @@ Returns all the foods from a particular category, e.g:
 ## Following routes prefixed with `/api/v1/levels`
 
 ### GET `/carbon`
-Returns the list of carbon output levels for coloring lists, e.g:
+Returns the list of carbon output levels for colouring lists, e.g:
 ```js
 [
   { id: 1, name: 'Low', color: 'green' },
@@ -103,7 +108,7 @@ Returns the list of carbon output levels for coloring lists, e.g:
 ```
 
 ### GET `/water`
-Returns the list of water usage levels for coloring lists, e.g:
+Returns the list of water usage levels for colouring lists, e.g:
 ```js
 [
   { id: 1, name: 'Low', color: 'lightblue' },
