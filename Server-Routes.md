@@ -1,7 +1,4 @@
-# Server-side routes 
-All routes prefixed with `/api/v1/foods`.
-
-## `/api/v1/foods`
+## Following routes prefixed with `/api/v1/foods`
 
 ### GET `/`
 Returns the list of foods for populating the main page, e.g:
@@ -61,7 +58,7 @@ Response:
 // TODO
 ```
 
-## `/api/v1/foodGroups`
+## Following routes prefixed with `/api/v1/foodGroups`
 
 ### GET `/`
 Returns the list of foods groups, e.g:
@@ -92,7 +89,7 @@ Returns all the foods from a particular category, e.g:
 ]
 ```
 
-## `/api/v1/levels`
+## Following routes prefixed with `/api/v1/levels`
 
 ### GET `/carbon`
 Returns the list of carbon output levels for coloring lists, e.g:
