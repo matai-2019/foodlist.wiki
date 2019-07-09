@@ -1,5 +1,7 @@
-## Foods Routes 
+# Server-side routes 
 All routes prefixed with `/api/v1/foods`.
+
+## `/api/v1/foods`
 
 ### GET `/`
 Returns the list of foods for populating the main page, e.g:
@@ -31,85 +33,85 @@ Returns a detailed object for the given `id`, e.g:
 }
 ```
 
-### PUT `/edit/:id`
-Edits a detailed object for the given `id`.
+### PUT `/:id`
+Edits a detailed object for the given `id`.  
+`req.body` (include `id`, and whatever fields you want to update)
+```js
+{
+  "id": 3,
+  "name": "Turkey",
+  "water_usage": 57
+}
+```
 
-### PUT `/new`
-Creates a detailed object.
+Response:
+```js
+// TODO
+```
 
+### POST `/`
+Creates a new food.  
+`req.body`:
+```js
+// TODO
+```
 
-## Categories Routes 
-All routes prefixed with `/api/v1/categories`.
+Response:
+```js
+// TODO
+```
 
+## `/api/v1/foodGroups`
 
-### GET `/meat`
-Returns the list of foods by category for populating the category page, e.g:
+### GET `/`
+Returns the list of foods groups, e.g:
+```js
+[
+  { id: 1, name: 'Fruits' },
+  { id: 2, name: 'Vegetables' },
+  { id: 3, name: 'Grains, beans, and legumes' },
+  { id: 4, name: 'Fish' },
+  { id: 5, name: 'Meat' },
+  { id: 6, name: 'Animal byproducts' }
+]
+```
+
+### GET `/:id`
+Returns all the foods from a particular category, e.g:
 ```js
 [
   {
     "id": 1,
     "name": "Lamb",
-    "food_group_id": 5
   },
   {
     "id": 2,
     "name": "Beef",
-    "food_group_id": 5
   },
   ...
 ]
 ```
 
-### GET `/fruit`
-Returns the list of foods by category for populating the category page, e.g:
+## `/api/v1/levels`
+
+### GET `/carbon`
+Returns the list of carbon output levels for coloring lists, e.g:
 ```js
 [
-  {
-    "id": 16,
-    "name": "Tomatoes",
-    "food_group_id": 1
-  },
-  {
-    "id": 22,
-    "name": "Apples",
-    "food_group_id": 1
-  },
-  ...
+  { id: 1, name: 'Low', color: 'green' },
+  { id: 2, name: 'Medium', color: 'yellow' },
+  { id: 3, name: 'High', color: 'orange' },
+  { id: 4, name: 'Extreme', color: 'red' }
 ]
 ```
 
-### GET `/grains`
-Returns the list of foods by category for populating the category page, e.g:
+### GET `/water`
+Returns the list of water usage levels for coloring lists, e.g:
 ```js
 [
-  {
-    "id": 13,
-    "name": "Rice",
-    "food_group_id": 3
-  },
-  {
-    "id": 15,
-    "name": "Lentils",
-    "food_group_id": 3
-  },
-  ...
-]
-```
-
-### GET `/vege`
-Returns the list of foods by category for populating the category page, e.g:
-```js
-[
-  {
-    "id": 4,
-    "name": 'Broccoli',
-    "food_group_id": 2 
-  },
-  {
-    "id": 14,
-    "name": "Potatoes",
-    "food_group_id": 2
-  },
-  ...
+  { id: 1, name: 'Low', color: 'lightblue' },
+  { id: 2, name: 'Medium', color: 'blue' },
+  { id: 3, name: 'High', color: 'mediumblue' },
+  { id: 4, name: 'Extreme', color: 'midnightblue' }
 ]
 ```
