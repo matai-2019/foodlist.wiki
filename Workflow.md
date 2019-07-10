@@ -1,5 +1,3 @@
-# Workflow
-
 ## When beginning a ticket
 
 1. Assign yourself to the ticket.
