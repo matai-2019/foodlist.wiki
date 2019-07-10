@@ -1,8 +1,8 @@
 ### / 
 Shows `FoodList` component with `TopMenu`. List of all foods.
 
-### /category/:foodGroupName
-Shows `FoodList` component of particular food group
+### /category/:name
+Shows `FoodList` component of particular category
 
 ### /details/:foodId 
 Shows `FoodDetails` component of individual food item
