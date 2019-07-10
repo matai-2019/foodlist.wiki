@@ -10,7 +10,7 @@
 
 ## When finishing a ticket
 
-1. Check that your work is fully tested. You didn't forget to right tests, did you?
+1. Check that your work is fully tested. You didn't forget to write tests, did you?
 1. `git pull origin development` into your branch. Handle any merge conflicts, then push your branch to GitHub.
 1. Create a **Pull Request** (the branches selected by default should be correct) of your current branch into `development`.
 1. Select all of your lead developers as a **Reviewer**, and make yourself an **Assignee**.
