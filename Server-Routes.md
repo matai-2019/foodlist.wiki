@@ -46,6 +46,13 @@ Response:
 // TODO
 ```
 
+### DEL `/:id`
+Deletes a food.  
+Response:
+```js
+// TODO
+```
+
 ### POST `/`
 Creates a new food.  
 `req.body`:
