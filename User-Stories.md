@@ -1,6 +1,6 @@
-**MVP**
+# User stories
 
-**Display**
+## Display team
 
 1. As a user I want to be able to view details for a particular food
 
@@ -12,12 +12,10 @@
 
 1. As a user I want to see an error message when a error has occurred
 
-**Edit**
+## Edit team
 
 6. As a user I want to be able to add a new food
 
 7. As a user I want to be able to edit an existing food
 
 8. As a user I want to be able to delete an existing food
-
-
