@@ -52,7 +52,7 @@ Creates a new food.
 ```js
 {
   "name": "Dragonfruit",
-  "food_group": "fruit",
+  "food_group_id": 1,
   "carbon_output": 101,
   "water_usage": 88
 }
