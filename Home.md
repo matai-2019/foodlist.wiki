@@ -1,11 +1,14 @@
-🎉 Welcome to the foodlist wiki 🎉
+## 🎉 Welcome to the FoodList wiki! 🎉
 
-The wiki is our home for documentation on this project.
+The wiki is the home for documentation on this project. Please update it if you change anything that will require documentation!
 
-It will include documentation on routes, actions, reducers, app flow, data model etc. Everything we need to keep track of the project and what it includes.
+Please read (and re-read) the [Workflow guide](/matai-2019/foodlist/wiki/Workflow/) for a step-by-step of how to manage your work during this experience.
 
-so...
+We expect that any code you push will:
+- follow the [Coding style guide](/matai-2019/foodlist/wiki/Coding-style-guide/).
+- be fully-tested
+- not include comments or `console` statements
+- be production-ready!
 
-Please update the documentation when you change something!
 
 Happy coding 😄
