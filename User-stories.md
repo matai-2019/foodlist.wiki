@@ -1,5 +1,3 @@
-# User stories
-
 ## Display team
 
 1. As a user I want to be able to view details for a particular food
