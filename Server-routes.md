@@ -7,12 +7,12 @@ Returns the list of foods for populating the main page, e.g:
   {
     "id": 1,
     "name": "Lamb",
-    "food_group_id": 5
+    "category_id": 5
   },
   {
     "id": 3,
     "name": "Peanut",
-    "food_group_id": 2
+    "category_id": 2
   },
   ...
 ]
@@ -24,7 +24,7 @@ Returns a detailed object for the given `id`, e.g:
 {
   "id": 3,
   "name": "Turkey",
-  "food_group": "meat",
+  "category": "meat",
   "carbon_output": 403,
   "water_usage": 52
 }
@@ -59,7 +59,7 @@ Creates a new food.
 ```js
 {
   "name": "Dragonfruit",
-  "food_group_id": 1,
+  "category_id": 1,
   "carbon_output": 101,
   "water_usage": 88
 }
