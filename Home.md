@@ -8,6 +8,7 @@ We expect that any code you push will:
 - follow the [Coding style guide](/matai-2019/foodlist/wiki/Coding-style-guide/).
 - be fully-tested
 - not include comments or `console` statements
+- don't `git add .`! You should know **exactly** what lines of code you are committing
 - be production-ready!
 
 
