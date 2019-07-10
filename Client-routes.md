@@ -1,15 +1,15 @@
-### / 
+### `/`
 Shows `FoodList` component with `TopMenu`. List of all foods.
 
-### /category/:name
+### `/category/:name`
 Shows `FoodList` component of particular category
 
-### /details/:foodId 
+### `/details/:foodId`
 Shows `FoodDetails` component of individual food item
 
-### /edit/:foodId
+### `/edit/:foodId`
 Shows `EditFood` component of individual food item with details populated and ready to edit
 
-### /new
+### `/new`
 Shows `NewFood` component of individual food item
 
