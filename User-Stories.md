@@ -14,10 +14,10 @@
 
 **Edit**
 
-1. As a user I want to be able to add a new food
+6. As a user I want to be able to add a new food
 
-1. As a user I want to be able to edit an existing food
+7. As a user I want to be able to edit an existing food
 
-1. As a user I want to be able to delete an existing food
+8. As a user I want to be able to delete an existing food
 
 
