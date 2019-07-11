@@ -19,8 +19,8 @@
 
 ## If your PR has Changes Requested
 
-1. Make the changes requested by the **Reviewer** (feel free to approach them to talk about them!)
-1. `git pull origin dev` into your branch. Handle any merge conflicts, then push your branch to GitHub.
+1. Make the changes requested by the **Reviewer** (feel free to approach them to talk about them!) and make sure to click _resolve conversation_ once those changes have been made.
+1. `git pull origin development` into your branch. Handle any merge conflicts, then push your branch to GitHub.
 1. Let your **Reviewer** know that you have made the requested changes.
 
 ## When your PR has been Approved
