@@ -13,6 +13,7 @@
 1. Check that your work is fully tested. You didn't forget to write tests, did you?
 1. `git pull origin development` into your branch. Handle any merge conflicts, then push your branch to GitHub.
 1. Create a **Pull Request** (the branches selected by default should be correct) of your current branch into `development`.
+1. Add `Closes #[issue-number]` to the PR comments as well as any other comments the Reviewer will need to know about.
 1. Select all of your lead developers as a **Reviewer**, and make yourself an **Assignee**.  
 (The lead developer that takes on your PR will also assign themselves as an assignee - so you know who to talk to about requested changes)
 1. Go over to your lead developers and let them know that you have made a **Pull Request**. Please bear with them as they may already have several waiting in the queue!
