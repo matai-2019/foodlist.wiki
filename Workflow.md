@@ -5,7 +5,8 @@
 1. If you need any further clarification about how the ticket should be worked on, speak to one of your lead developers.
 1. When you feel you have all the information needed to commence development, move the ticket to **In Progress**.
 1. `git pull` latest on the `development` branch.
-1. Create a new branch with the following naming: `[issue-number]-[brief-title-in-kebab-case]`, e.g.:
+1. Create a new branch with the following naming: `[issue-number]-[brief-title-in-kebab-case]`,  
+e.g:
 `5-create-food-component`
 
 ## When finishing a ticket
