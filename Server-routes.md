@@ -37,6 +37,8 @@ Edits a detailed object for the given `id`.
 {
   "id": 3,
   "name": "Turkey",
+  "category_id": 1,
+  "carbon_output": 1000
   "water_usage": 57
 }
 ```
