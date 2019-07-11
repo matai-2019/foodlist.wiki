@@ -87,7 +87,7 @@ Returns the list of foods groups, e.g:
 ]
 ```
 
-### GET `/:id`
+### GET `/:categoryName`
 Returns all the foods from a particular category, e.g:
 ```js
 [
