@@ -70,7 +70,7 @@ Response:
 // TODO
 ```
 
-## Following routes prefixed with `/api/v1/foodGroups`
+## Following routes prefixed with `/api/v1/category`
 
 ### GET `/`
 Returns the list of foods groups, e.g:
