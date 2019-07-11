@@ -69,7 +69,7 @@ Creates a new food.
 
 Response:
 ```js
-// TODO
+rowId : Number
 ```
 
 ## Following routes prefixed with `/api/v1/category`
