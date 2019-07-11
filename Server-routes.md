@@ -24,7 +24,7 @@ Returns a detailed object for the given `id`, e.g:
 {
   "id": 3,
   "name": "Turkey",
-  "category": "meat",
+  "category": "Meat",
   "carbon_output": 403,
   "water_usage": 52
 }
