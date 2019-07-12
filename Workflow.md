@@ -12,7 +12,8 @@ e.g:
 ## When finishing a ticket
 
 1. Check that your work is fully tested. You didn't forget to write tests, did you?
-1. `git pull origin development` into your branch. Handle any merge conflicts, then push your branch to GitHub.
+1. `git pull origin development` into your branch. 
+1. Handle any merge conflicts, check all tests are *passing* and then push your branch to GitHub.
 1. Create a **Pull Request** (the branches selected by default should be correct) of your current branch into `development`.
 1. Add `Closes #[issue-number]` to the PR comments as well as any other comments the Reviewer will need to know about.
 1. Select all of your lead developers as a **Reviewer**, and make yourself an **Assignee**.  
