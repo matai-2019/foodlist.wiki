@@ -17,6 +17,14 @@
 
 ## Sprint 2
 
+## Visual
+
+3. As a user, I want to see labels against each food to represent their impact
+
+4. As a user, I want to see a wait indicator when the client is busy
+
+5. As a user, I want to see an error message when an error has occurred
+
 ## Search and sort
 
 9. As a user, I want to sort the list I see in A-Z order
@@ -27,10 +35,3 @@
 
 12. As a user, I want to sort the list I see into high - low water usage
 
-## Visual
-
-3. As a user, I want to see labels against each food to represent their impact
-
-4. As a user, I want to see a wait indicator when the client is busy
-
-5. As a user, I want to see an error message when an error has occurred
