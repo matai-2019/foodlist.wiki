@@ -4,7 +4,7 @@
 
 1. As a user I want to be able to view details for a particular food
 
-1. As a user I want to be able to view foods from a particular food group
+2. As a user I want to be able to view foods from a particular food group
 
 ## Edit team
 
@@ -25,6 +25,8 @@
 4. As a user, I want to see a wait indicator when the client is busy
 
 5. As a user, I want to see an error message when an error has occurred
+
+13. As a user, I would like to visualise the data in a graph
 
 ## Search and sort
 
