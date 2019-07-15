@@ -1,4 +1,4 @@
-##Sprint 1
+## Sprint 1
 
 ## Display team
 
@@ -15,9 +15,9 @@
 8. As a user I want to be able to delete an existing food
 
 
-##Sprint 2
+## Sprint 2
 
-##Search and sort
+## Search and sort
 
 9. As a user, I want to sort the list I see in A-Z order
 
@@ -27,7 +27,7 @@
 
 12. As a user, I want to sort the list I see into high - low water usage
 
-##Visual
+## Visual
 
 3. As a user, I want to see labels against each food to represent their impact
 
