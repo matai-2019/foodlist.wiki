@@ -14,6 +14,7 @@
 
 8. As a user I want to be able to delete an existing food
 
+</br>
 
 ## Sprint 2
 
